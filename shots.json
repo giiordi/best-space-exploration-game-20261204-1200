@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg", "query": "?shot=1", "description": "Title screen with the ship, Nacre, expedition HUD and populated discovery log", "width": 1280, "height": 720 },
+  { "name": "2-flight.jpg", "query": "?shot=2", "description": "Mid-flight at Nacre: luminous planet, survey ship with thrust and drift trail, fuel, hull, Data and journal", "width": 1280, "height": 720 },
+  { "name": "3-scan.jpg", "query": "?shot=3", "description": "Active resonance scan at 79 percent, scan rings and discovery signal", "width": 1280, "height": 720 },
+  { "name": "4-chart.jpg", "query": "?shot=4", "description": "Expedition atlas with ten surveyed systems, Veil signal and full discovery log panel", "width": 1280, "height": 720 }
+]

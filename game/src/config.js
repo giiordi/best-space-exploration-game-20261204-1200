@@ -1,0 +1,11 @@
+export const WIDTH = 1280;
+export const HEIGHT = 720;
+export const VIEW = 968;
+export const SEED = 731904;
+export const MISSION_SECONDS = 1500;
+export const MAP_WIDTH = 7600;
+export const MAP_HEIGHT = 5400;
+export const COLORS = { ink:'#070d18', panel:'#0b1420', line:'#223644', text:'#e7eee6', dim:'#7e98a4', teal:'#79e3c2', gold:'#edb76c', danger:'#ff7e70' };
+export const SYSTEM_NAMES = ['Lumen Reach','Copperwake','Morrow Tide','The Quiet Crown','Saffron Deep','Hollow Choir','Pale Orchard','Vesper Crossing','Glass Meridian','Cinder Archive','Stillwater','Veil’s Edge'];
+export const PALETTES = [ ['#7fe5cc','#287b83','#123e58'], ['#ffc68b','#bb654d','#503651'], ['#c5b4fa','#7462a6','#292e62'], ['#b2d8ea','#517b9d','#243c65'], ['#efd48c','#ba9251','#574f48'], ['#fa9d9a','#a75072','#402e55'] ];
+export const DISCOVERIES = [ ['Luminous tidal forests','Bioluminescent canopies follow the moons.'], ['A sea suspended in glass','Silicate reefs hold an ocean above the crust.'], ['A choir beneath the ice','Resonant caverns repeat our survey signal.'], ['Gardens of magnetic dust','Iron blooms turn to face the distant sun.'], ['Fossils of a vanished sky','Cloud-shaped minerals preserve an ancient storm.'], ['The patient machines','Quiet beacons still count an unknown calendar.'], ['Rain that falls upward','Charged droplets climb into the upper atmosphere.'], ['An ocean without a shore','A living current circles the entire world.'], ['The memory of a comet','Crystalline strata preserve a stellar passage.'], ['Seeds in the dark','Dormant spores wait for a thousand-year sunrise.'], ['A second heartbeat','A tiny moon shares the planet’s molten core.'], ['The edge of the possible','Gravity folds around an empty point in space.'] ];
